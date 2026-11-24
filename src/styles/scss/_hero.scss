@@ -23,7 +23,9 @@
   .hero-content {
     display: flex;
     flex-direction: column;
-    max-width: 350px;
+    // Wide enough that the intro is about as tall as the photo, so the
+    // heading lines up with the top of the photo instead of rising above it.
+    max-width: 540px;
 
     h1 {
       // Fills the width on mobile (viewport-scaled) and caps at 3rem on the
@@ -33,6 +35,8 @@
     }
     p {
       margin-bottom: 25px;
+      // Justified text leaves big gaps between words at this width.
+      text-align: left;
     }
   }
 
